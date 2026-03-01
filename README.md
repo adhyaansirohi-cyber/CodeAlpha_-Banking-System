@@ -1,2 +1,2 @@
 # CodeAlpha_ Banking System
-Project implementing structured programming concepts with efficient logic building and real-world problem solving approach.
+A console-based banking application built in C++ that simulates real-world banking operations such as account creation, deposits, withdrawals, and fund transfers.
